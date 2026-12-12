@@ -18,8 +18,8 @@
 )
 
 #set text(
-  font: ("Arial", "Liberation Sans", "Helvetica Neue"),
-  size: 9.5pt,
+  font: "Inter",
+  size: 9.2pt,
   fill: black,
   lang: lang,
 )

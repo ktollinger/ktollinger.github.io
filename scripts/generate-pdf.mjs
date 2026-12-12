@@ -56,6 +56,8 @@ for (const target of targets) {
       'compile',
       '--root',
       '.',
+      '--font-path',
+      'typst/fonts',
       target.template,
       outPath,
       '--input',
