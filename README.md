@@ -1,42 +1,44 @@
-# Kamil Tollinger – Web CV
+# Kamil Tollinger – Web & PDF CV
 
-Zdrojový kód osobního webového životopisu dostupného online na adrese:
+Zdrojový kód osobního životopisu (web i PDF) dostupného online na adrese:
 👉 **[https://ktollinger.github.io/](https://ktollinger.github.io/)**
 
-## Technologie
+## Architektura (Single Source of Truth)
 
-* **Generátor:** [Eleventy (11ty)](https://www.11ty.dev/) – lehký SSG bez runtime klientského JS balastu
-* **Šablonovací jazyk:** Liquid + Markdown
-* **Deployment:** Nativní [GitHub Pages](https://pages.github.com/) přes oficiální GitHub Actions (`actions/deploy-pages@v4`)
-* **Styling:** CSS s podporou Light / Dark módu a print stylů pro tisk
+Veškerá fakta životopisu (CS i EN) jsou uložena v jediném strukturovaném souboru `src/_data/cv.yaml`. Z tohoto jednoho zdroje se generují oba výstupy:
+
+* **Web:** [Eleventy (11ty)](https://www.11ty.dev/) + Liquid šablony (`src/_includes/cv-content.liquid`) → statický web s Light/Dark módem
+* **PDF (Visual & ATS):** [Typst](https://typst.app/) (`typst/visual.typ`, `typst/ats.typ`) → 4 PDF verze (`CS`, `EN`, `CS_ATS`, `EN_ATS`) + možnost cílených exportů podle tagů (`--input focus=crypto`)
+* **Deployment:** Nativní [GitHub Pages](https://pages.github.com/) přes oficiální GitHub Actions (`actions/deploy-pages@v4`) – při každém pushi se automaticky přegenerují PDF i web
 
 ## Vývoj
 
 ### Požadavky
 * Node.js 20+
+* [Typst](https://typst.app/) (`brew install typst`)
 
 ### Instalace závislostí
 ```bash
-npm install
+pnpm install
 ```
 
-### Lokální vývojový server
-Spustí lokální server na `http://localhost:8888` s automatickým reloadem při změně souborů:
+### Lokální vývojový server (web)
 ```bash
-npm start
+pnpm start
 ```
 
-### Sestavení produkční verze
-Vygeneruje statický web do adresáře `_site/`:
+### Generování PDF verzí (Typst)
+Vygeneruje všechny 4 PDF varianty do `src/_assets/pdf/`:
 ```bash
-npm run build
+pnpm run generate-pdf
 ```
 
-### Generování PDF verze
+### Cílený export PDF podle tagu (např. kryptografie)
 ```bash
-npm run generate-pdf
+typst compile --root . typst/visual.typ /tmp/CV_Crypto_EN.pdf --input lang=en --input focus=crypto
 ```
 
-## Deployment
-
-Nasazování probíhá automaticky při každém pushi do větve `main` přes workflow `.github/workflows/eleventy.yml`. GitHub Action sestaví web a publikuje výsledný artefakt přímo do CDN GitHub Pages.
+### Sestavení produkční verze webu
+```bash
+pnpm run build
+```

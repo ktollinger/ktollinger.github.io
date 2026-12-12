@@ -30,8 +30,17 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Set up Typst
+        uses: typst-community/setup-typst@v4
+
+      - name: Install fonts for Typst PDF rendering
+        run: sudo apt-get update && sudo apt-get install -y fonts-inter fonts-liberation
+
       - name: Install dependencies
         run: npm ci || npm install
+
+      - name: Generate PDF versions with Typst
+        run: npm run generate-pdf
 
       - name: Build Eleventy site
         run: npm run build

@@ -1,0 +1,63 @@
+<div class="cv-layout">
+  <div class="cv-layout__main">
+    <h2>{{ cv.labels.profile[lang] }}</h2>
+    <p>{{ cv.profile.summary[lang] }}</p>
+    <ul>
+      {% for item in cv.profile.highlights %}
+      <li>{{ item[lang] }}</li>
+      {% endfor %}
+    </ul>
+
+    <h2>{{ cv.labels.experience[lang] }}</h2>
+    <ul>
+      {% for exp in cv.experience %}
+      <li><strong>{{ exp.period }} | {{ exp.role[lang] }}</strong> – {{ exp.company[lang] }}</li>
+      {% endfor %}
+    </ul>
+
+    <h2>{{ cv.labels.projects[lang] }}</h2>
+    {% for proj in cv.projects %}
+    <h3>{{ proj.name[lang] }}, {{ proj.client[lang] }} ({{ proj.period }})</h3>
+    <p>{{ proj.summary[lang] }}</p>
+    {% if proj.bullets.size > 0 %}
+    <ul>
+      {% for b in proj.bullets %}
+      <li>{{ b[lang] }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="cv-layout__sidebar">
+    <h2>{{ cv.labels.skills[lang] }}</h2>
+    {% for group in cv.skills %}
+    <h3>{{ group.category[lang] }}</h3>
+    <ul>
+      {% for item in group.items %}
+      <li>{{ item[lang] }}</li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+
+    <h2>{{ cv.labels.education[lang] }}</h2>
+    <ul>
+      {% for edu in cv.education %}
+      <li>{{ edu.period }} {{ edu.school[lang] }} – {{ edu.detail[lang] }}</li>
+      {% endfor %}
+    </ul>
+
+    <h2>{{ cv.labels.trainings[lang] }}</h2>
+    <ul>
+      {% for tr in cv.trainings %}
+      <li>
+        {% if tr.highlight %}
+        <strong>{{ tr.name[lang] }}</strong> – <em>{{ tr.meta[lang] }}</em>
+        {% else %}
+        {{ tr.name[lang] }} ({{ tr.meta[lang] }})
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

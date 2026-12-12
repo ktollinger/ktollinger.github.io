@@ -1,0 +1,470 @@
+# Single Source of Truth – Kamil Tollinger CV
+# Čistá strukturovaná fakta bez formátování (CS + EN).
+# Čteno jak Eleventy (web ktollinger.github.io), tak Typstem (PDF Visual + ATS).
+
+person:
+  name: Kamil Tollinger
+  role:
+    cs: Senior Backend Software Engineer · Technical Analyst
+    en: Senior Backend Software Engineer · Technical Analyst
+  location:
+    cs: Praha, Česká republika
+    en: Prague, Czech Republic
+  phone: "+420 602 278 282"
+  email: kamil.tollinger@gmail.com
+  linkedin:
+    label: linkedin.com/in/ktollinger
+    url: https://www.linkedin.com/in/ktollinger/
+  github:
+    label: github.com/ktollinger
+    url: https://github.com/ktollinger
+  web:
+    label: ktollinger.github.io
+    url: https://ktollinger.github.io/
+  photo: ../src/_assets/img/kamil.jpg
+
+labels:
+  profile:
+    cs: Profil
+    en: Profile
+  experience:
+    cs: Přehled zaměstnání a kontraktů
+    en: Employment & Contract History
+  projects:
+    cs: Vybrané projekty
+    en: Selected Projects
+  skills:
+    cs: Shrnutí znalostí
+    en: Knowledge Summary
+  education:
+    cs: Vzdělání
+    en: Education
+  trainings:
+    cs: Školení a kurzy
+    en: Trainings & Courses
+
+profile:
+  summary:
+    cs: >-
+      Senior software engineer s více než 20 lety praxe ve vývoji kritických business systémů,
+      především v bankovním a finančním sektoru. Zaměřuji se na server-side vývoj v Javě a Kotlinu
+      v mikroslužbové architektuře, s přesahem do oblasti analýzy, návrhu architektury
+      a zajišťování kvality. Aktivně využívám moderní AI nástroje pro zvýšení efektivity
+      vývoje a kvality kódu.
+    en: >-
+      Senior software engineer with over 20 years of experience building critical business
+      systems, primarily in the banking and financial sector. Focused on server-side
+      development in Java and Kotlin and microservices architecture, with a strong overlap into
+      analysis, software architecture and quality assurance. Actively using modern AI
+      tools to increase development efficiency and code quality.
+  highlights:
+    - tags: [backend, banking, architect]
+      cs: "20+ let v bankovnictví a e-bankingu: elektronické podepisování dokumentů, platební systémy, cenotvorba klientů"
+      en: "20+ years in banking and e-banking: digital document signing, payment systems, client pricing"
+    - tags: [crypto, security, banking]
+      cs: "Praktická znalost kryptografie: vlastní implementace šifrovacích a podpisových knihoven (DES, RSA); PKI, XML Signature, PKCS#7/#12"
+      en: "Hands-on cryptography background: implemented DES/RSA encryption and signing libraries; PKI, XML Signature, PKCS#7/#12"
+    - tags: [backend, k8s, cloud]
+      cs: "Produkční zkušenost s cloud-native stackem: OpenShift/Kubernetes, GitOps (ArgoCD), Kafka, PostgreSQL"
+      en: "Production experience with a cloud-native stack: OpenShift/Kubernetes, GitOps (ArgoCD), Kafka, PostgreSQL"
+    - tags: [architect, lead]
+      cs: "Role vedoucího týmu a architekta na bankovních a monitorovacích produktech"
+      en: "Team lead and architect roles on banking and monitoring products"
+
+experience:
+  - period: "2021–2026"
+    role:
+      cs: Senior Backend Software Engineer (IČO / kontrakt)
+      en: Senior Backend Software Engineer (Contractor / B2B)
+    company:
+      cs: Komerční banka, a.s., Praha
+      en: Komerční banka, a.s., Prague
+  - period: "2012–2021"
+    role:
+      cs: Senior Java Developer & Team Lead (IČO / kontrakt)
+      en: Senior Java Developer & Team Lead (Contractor / B2B)
+    company:
+      cs: Česká spořitelna, a.s., Praha
+      en: Česká spořitelna, a.s., Prague
+  - period: "2007–2016"
+    role:
+      cs: Agile Team Leader, Architect & Developer (HPP)
+      en: Agile Team Leader, Architect & Developer (Full-time Employee)
+    company:
+      cs: StringData, s.r.o., Praha
+      en: StringData, s.r.o., Prague
+  - period: "1994–2007"
+    role:
+      cs: Software Engineer & Team Lead
+      en: Software Engineer & Team Lead
+    company:
+      cs: Bankovní systémy a kryptografie (OfficeLine)
+      en: Banking systems & cryptography (OfficeLine)
+
+projects:
+  - id: multisigning
+    name:
+      cs: MultiSigning
+      en: MultiSigning
+    client:
+      cs: Komerční banka, a.s.
+      en: Komerční banka, a.s.
+    period: "2021–2026"
+    tags: [backend, java, kotlin, k8s, crypto, security, architect]
+    summary:
+      cs: >-
+        Rozsáhlá mikroslužbová aplikace pro orchestraci podepisování dokumentů. Uživatelský systém
+        vytvoří podpisový případ, zaregistruje dokumenty a aplikace provede jednotlivé účastníky
+        potřebnými kroky až k finálnímu podepsání.
+      en: >-
+        Large microservices-based application responsible for orchestrating the signing of
+        documents. A client system creates a signing case, registers documents and the application
+        guides all participants through the necessary steps up to final signature.
+    bullets:
+      - cs: Kontraktor (IČO) v Komerční bance od roku 2021, práce v DevOps týmu
+        en: Contractor (B2B) at Komerční banka since 2021, working in a DevOps team
+      - cs: Vývoj mikroslužeb (Java, Spring Boot) s architekturou vycházející z Domain-Driven Design (DDD)
+        en: Developed microservices (Java, Spring Boot) using an architecture based on Domain-Driven Design (DDD)
+      - cs: "Implementace backendových vrstev: BC (Business Components) s napojením na PostgreSQL, Redis, Kafku a BFF (Backend for Frontend) pro integraci s Angular SPA"
+        en: "Implemented backend layers: Business Components (BC) connected to PostgreSQL, Redis, and Kafka, alongside a Backend for Frontend (BFF) integrating with an Angular SPA"
+      - cs: Spolupráce na interních sdílených/core knihovnách v Kotlinu (code review, připomínkování a návrhy úprav API) a jejich integrace do mikroslužeb v Javě 25 / Spring Boot
+        en: Reviewed and contributed to internal shared/core libraries in Kotlin (code reviews, RFCs, API design) and integrated them into Java 25 / Spring Boot microservices
+      - cs: Zabezpečení API endpointů pomocí JWT tokenů (technické i uživatelské) a integrace s OAuth Proxy
+        en: Secured API endpoints with JWT tokens (technical and user) and OAuth Proxy integration
+      - cs: Správa infrastruktury a kontejnerů v prostředí OpenShift / Kubernetes (PaaS) pomocí Helm/YAML manifestů
+        en: Managed infrastructure and containers in an OpenShift / Kubernetes (PaaS) environment using Helm/YAML manifests
+      - cs: Pokročilé CI/CD pipelines (Jenkins, Bitbucket), nasazování pomocí GitOps (ArgoCD) a troubleshooting přes K8s dashboard
+        en: Maintained CI/CD pipelines (Jenkins, Bitbucket), deployed via GitOps (ArgoCD) and troubleshot workloads via the K8s dashboard
+      - cs: Agilní vývoj s využitím Trunk Based Development – automatické zakládání dynamických Review prostředí v K8s pro každý Pull Request
+        en: Applied Trunk Based Development, including automatic provisioning of dynamic Review environments in K8s for every Pull Request
+      - cs: Návrh a implementace automatizovaných post-deployment regresních testů (TypeScript / Mocha)
+        en: Designed and implemented automated post-deployment regression tests (TypeScript / Mocha)
+
+  - id: personal-finance-web
+    name:
+      cs: Osobní finanční aplikace – web
+      en: Personal finance web application
+    client:
+      cs: Osobní projekt
+      en: Side project
+    period: "2023–2026"
+    tags: [backend, java, kotlin, architect]
+    summary:
+      cs: >-
+        Webová aplikace pro osobní účetnictví a plánování rozpočtů (~10 databázových tabulek).
+        Aktuálně probíhá refaktoring a postupný přepis backendu z Javy do Kotlinu.
+      en: >-
+        Web application for personal accounting and budget planning (~10 database tables).
+        Currently undergoing progressive backend refactoring and migration from Java to Kotlin.
+    bullets:
+      - cs: "Role: hlavní autor a architekt řešení"
+        en: "Role: main author and solution architect"
+      - cs: "Backend: PostgreSQL, Java 25 → postupný přepis do Kotlinu, Quarkus 3, REST API, JWT autentizace"
+        en: "Backend: PostgreSQL, Java 25 → progressive migration to Kotlin, Quarkus 3, REST API, JWT authentication"
+      - cs: "Frontend & dokumentace: TypeScript, Vue 3, Pinia, VitePress"
+        en: "Frontend & docs: TypeScript, Vue 3, Pinia, VitePress"
+
+  - id: android-planner
+    name:
+      cs: Finanční plánovač – Android aplikace
+      en: Financial planner – Android application
+    client:
+      cs: Osobní projekt
+      en: Side project
+    period: "2024"
+    tags: [kotlin, mobile]
+    summary:
+      cs: Jednoduchá Android aplikace pro měsíční finanční plánování.
+      en: Simple Android application for monthly financial planning.
+    bullets:
+      - cs: "Role: hlavní autor a architekt řešení | Technologie: Android SDK 14, Kotlin 2.0, Room, Jetpack Compose"
+        en: "Role: main author and solution architect | Tech: Android SDK 14, Kotlin 2.0, Room, Jetpack Compose"
+
+  - id: cess-cpt
+    name:
+      cs: CESS/CPT (Customer Pricing Tool)
+      en: CESS/CPT (Customer Pricing Tool)
+    client:
+      cs: Česká spořitelna, a.s.
+      en: Česká spořitelna, a.s.
+    period: "2016–2021"
+    tags: [backend, java, banking]
+    summary:
+      cs: >-
+        Konfigurační databáze, sada nástrojů pro správu dat a zhruba 70 Spring Batch úloh
+        pro výpočet poplatků a benefitů klientů.
+      en: >-
+        Configuration database, management tooling, and ~70 Spring Batch jobs/applications
+        calculating client fees and benefits.
+    bullets:
+      - cs: "Agilní (Scrum) tým – vývojář, technická podpora, podpora provozu"
+        en: "Agile (Scrum) team – developer, technical support, production support"
+      - cs: "Technologie: Java, Spring, Spring Batch, REST, SOAP, Oracle SQL"
+        en: "Technologies: Java, Spring, Spring Batch, REST, SOAP, Oracle SQL"
+
+  - id: cloud-backup
+    name:
+      cs: Cloud Data Backup Tool
+      en: Cloud Data Backup Tool
+    client:
+      cs: Česká spořitelna, a.s.
+      en: Česká spořitelna, a.s.
+    period: "2015"
+    tags: [backend, java, cloud, architect]
+    summary:
+      cs: >-
+        Spring Boot CLI nástroj pro inkrementální zálohování uživatelských dat z Google Cloud domény.
+        Návrh architektury, datového modelu i implementace (Java, Spring Boot, Google Cloud Services).
+      en: >-
+        Spring Boot CLI tool for incremental backup of user data from a Google Cloud domain.
+        Responsible for architecture, data model and implementation (Java, Spring Boot, Google Cloud Services).
+    bullets: []
+
+  - id: sydesk
+    name:
+      cs: SyDesk
+      en: SyDesk
+    client:
+      cs: StringData, s.r.o.
+      en: StringData, s.r.o.
+    period: "2007–2016"
+    tags: [backend, java, architect, lead]
+    summary:
+      cs: >-
+        Systém pro monitoring aplikací a infrastruktury. Nízkoúrovňoví agenti sbírají data,
+        která se ukládají a zpracovávají do notifikací a SLA reportů.
+      en: >-
+        Application and infrastructure monitoring system. Low-level agents collect infrastructure
+        data processed into real-time/predictive notifications and SLA reports.
+    bullets:
+      - cs: "Odpovědnosti: Agile Team Leader (Kanban), architekt, vývojář | Technologie: Java, PHP, Oracle SQL"
+        en: "Responsibilities: Agile Team Leader (Kanban), Architect, Developer | Tech: Java, PHP, Oracle SQL"
+
+  - id: contract-archive
+    name:
+      cs: Contract Archive
+      en: Contract Archive
+    client:
+      cs: Česká spořitelna, a.s.
+      en: Česká spořitelna, a.s.
+    period: "2014–2015"
+    tags: [backend, java, cloud, lead]
+    summary:
+      cs: >-
+        Elektronický archiv smluv a workflow aplikace v prostředí Google Cloud. Vedoucí malého týmu,
+        analýza a vývoj (Java, REST, Google AppEngine, Datastore, Cloud SQL, AngularJS).
+      en: >-
+        Electronic Contract Archive – workflow web application for internal documents on Google Cloud.
+        Team lead, analysis and development (Java, REST, Google AppEngine, Datastore, Cloud SQL, AngularJS).
+    bullets: []
+
+  - id: brasil-cskn
+    name:
+      cs: Brasil/CSKN
+      en: Brasil/CSKN
+    client:
+      cs: Česká spořitelna, a.s.
+      en: Česká spořitelna, a.s.
+    period: "2012"
+    tags: [backend, java, banking]
+    summary:
+      cs: >-
+        Součást projektu Brasil (jednotný pobočkový front-end a zavádění SOA). Vývoj modulu pro parsování
+        XML z katastru nemovitostí a generování tisknutelných PDF dokumentů (Java, XML, XSLT).
+      en: >-
+        Part of project Brasil (unified branch front-end and SOA adoption). Developed a module for parsing
+        cadastral XML data and generating printable PDF documents (Java, XML, XSLT).
+    bullets: []
+
+  - id: elbst
+    name:
+      cs: ELBST
+      en: ELBST
+    client:
+      cs: ČSOB, a.s.
+      en: ČSOB, a.s.
+    period: "2010"
+    tags: [backend, java, banking]
+    summary:
+      cs: >-
+        Workflow aplikace pro podporu UAT testů a komunikaci mezi interními a externími týmy.
+        Analýza, vývoj a podpora (Java, JSP, Oracle SQL).
+      en: >-
+        Workflow-driven web application supporting UAT tests and communication between internal
+        and external teams. Analysis, development and support (Java, JSP, Oracle SQL).
+    bullets: []
+
+  - id: officeline-crypto
+    name:
+      cs: Starší projekty – OfficeLine & kryptografie
+      en: Earlier projects – OfficeLine & Cryptography
+    client:
+      cs: Bankovní systémy (~15 bank)
+      en: Banking systems (~15 banks)
+    period: "1994–2007"
+    tags: [crypto, security, banking, lead]
+    summary:
+      cs: >-
+        Elektronické bankovnictví OfficeLine pro cca 15 bank – platební příkazy a bezpečný přenos dat
+        včetně silného šifrování a elektronického podepisování (vedoucí týmu, vývoj, integrace).
+      en: >-
+        Electronic banking system OfficeLine used by ~15 banks – payment orders and secure transfer
+        with strong encryption and digital signing (team lead, development, banking integrations).
+    bullets:
+      - cs: Vývoj vlastních šifrovacích a podpisových knihoven pro bankovní systémy (DES, RSA) pro bezpečnou komunikaci mezi backendy
+        en: Developed custom encryption and signing libraries for banking systems (DES, RSA) for secure backend communication
+
+skills:
+  - category:
+      cs: Jazyky
+      en: Languages
+    items:
+      - cs: Čeština – rodilý mluvčí
+        en: Czech – native
+      - cs: Angličtina – plynně
+        en: English – fluent
+
+  - category:
+      cs: Backend a integrace
+      en: Backend & Integration
+    items:
+      - cs: Java (primární, JDK 8–25)
+        en: Java (primary, JDK 8–25)
+      - cs: Kotlin (Quarkus backend, code review & integrace knihoven, Android)
+        en: Kotlin (Quarkus backend, library reviews & integration, Android)
+      - cs: Spring / Spring Boot, Spring Batch
+        en: Spring / Spring Boot, Spring Batch
+      - cs: Quarkus (REST mikroslužby)
+        en: Quarkus (REST microservices)
+      - cs: REST (Jersey), SOAP, WS-Security
+        en: REST (Jersey), SOAP, WS-Security
+      - cs: OAuth 2, JWT tokeny
+        en: OAuth 2, JWT tokens
+      - cs: Kafka, Redis
+        en: Kafka, Redis
+      - cs: Mikroslužby, Domain-Driven Design (DDD), BFF pattern
+        en: Microservices, Domain-Driven Design (DDD), BFF pattern
+
+  - category:
+      cs: Cloud, DevOps & nástroje
+      en: Cloud, DevOps & Tools
+    items:
+      - cs: OpenShift / Kubernetes (PaaS), Helm
+        en: OpenShift / Kubernetes (PaaS), Helm
+      - cs: GitOps (ArgoCD), Jenkins, Bitbucket, Nexus
+        en: GitOps (ArgoCD), Jenkins, Bitbucket, Nexus
+      - cs: Git, Trunk Based Development
+        en: Git, Trunk Based Development
+      - cs: Unix / Linux (instalace a administrace)
+        en: Unix / Linux (installation & administration)
+      - cs: Atlassian Jira (uživatelsky i administrace)
+        en: Atlassian Jira (user & administration)
+
+  - category:
+      cs: Databáze & XML
+      en: Databases & XML
+    items:
+      - cs: PostgreSQL, Oracle, MySQL, SQL, JDBC, JPA
+        en: PostgreSQL, Oracle, MySQL, SQL, JDBC, JPA
+      - cs: XML, XML Schema, XPath, XSLT (včetně generování PDF)
+        en: XML, XML Schema, XPath, XSLT (including PDF generation)
+
+  - category:
+      cs: Kryptografie & bezpečnost
+      en: Cryptography & Security
+    items:
+      - cs: PKI, XML Signature, PKCS#7, PKCS#12
+        en: PKI, XML Signature, PKCS#7, PKCS#12
+      - cs: Implementace šifrovacích knihoven (DES, RSA)
+        en: Custom encryption & signing libraries (DES, RSA)
+
+  - category:
+      cs: Testování, metodiky & AI
+      en: Testing, Methodology & AI
+    items:
+      - cs: JUnit, Mockito, EasyMock, TDD
+        en: JUnit, Mockito, EasyMock, TDD
+      - cs: Agilní vývoj (Scrum, Kanban, XP)
+        en: Agile Development (Scrum, Kanban, XP)
+      - cs: AI-asistovaný vývoj (GitHub Copilot, Windsurf – prompty a větší refaktoringy)
+        en: AI-assisted development (GitHub Copilot, Windsurf – prompting & large refactorings)
+
+  - category:
+      cs: Frontend & dokumentace
+      en: Frontend & Docs
+    items:
+      - cs: HTML, CSS, JavaScript, TypeScript, Vue 3, Pinia, VitePress
+        en: HTML, CSS, JavaScript, TypeScript, Vue 3, Pinia, VitePress
+
+education:
+  - period: "1984–1988"
+    school:
+      cs: Střední průmyslová škola strojní a elektrotechnická, Ústí nad Labem
+      en: Secondary Technical School of Mechanical and Electrical Engineering (SPŠSE), Ústí nad Labem
+    detail:
+      cs: Obor Elektrotechnika, maturita
+      en: Electrical Engineering, Maturita (high school diploma)
+
+trainings:
+  - name:
+      cs: Developing Solutions for Microsoft Azure (AZ-204)
+      en: Developing Solutions for Microsoft Azure (AZ-204)
+    meta:
+      cs: probíhá kurz (Udemy)
+      en: course in progress (Udemy)
+    highlight: true
+  - name:
+      cs: Azure Fundamentals (AZ-900)
+      en: Azure Fundamentals (AZ-900)
+    meta:
+      cs: probíhá příprava na zkoušku (Udemy)
+      en: exam preparation in progress (Udemy)
+    highlight: true
+  - name:
+      cs: Kotlin for Java Developers
+      en: Kotlin for Java Developers
+    meta:
+      cs: Coursera / JetBrains 2026
+      en: Coursera / JetBrains 2026
+  - name:
+      cs: Security Maturity, level I
+      en: Security Maturity, level I
+    meta:
+      cs: Komerční banka 2023
+      en: Komerční banka 2023
+  - name:
+      cs: Kotlin for Java Developers
+      en: Kotlin for Java Developers
+    meta:
+      cs: Udemy 2023
+      en: Udemy 2023
+  - name:
+      cs: VueJS – The Complete Guide
+      en: VueJS – The Complete Guide
+    meta:
+      cs: Udemy 2023
+      en: Udemy 2023
+  - name:
+      cs: Android Development Masterclass
+      en: Android Development Masterclass
+    meta:
+      cs: Udemy 2021
+      en: Udemy 2021
+  - name:
+      cs: Přípravný kurz k certifikaci Java SE
+      en: Java SE certification preparation course
+    meta:
+      cs: Udemy 2017
+      en: Udemy 2017
+  - name:
+      cs: AngularJS
+      en: AngularJS
+    meta:
+      cs: Angular.cz 2015
+      en: Angular.cz 2015
+  - name:
+      cs: JavaEE 6 Application Development
+      en: JavaEE 6 Application Development
+    meta:
+      cs: GOPAS 2015
+      en: GOPAS 2015

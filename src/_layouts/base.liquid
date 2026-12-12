@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <title>{{ title | default: page.fileSlug }}</title>
+    <title>{{ title | default: cv.person.name }}</title>
     <meta name="build-time" content="{{ build.timestamp }}">
     <!-- Build timestamp: {{ build.formatted }} -->
 
@@ -53,14 +53,14 @@
       <div class="container">
         <div class="metadata">
           <div class="metadata__header">
-            <h1>{{ title | default: page.fileSlug }}</h1>
+            <h1>{{ title | default: cv.person.name }}</h1>
           </div>
-          <div class="subtitle">{{ description }}</div>
-          <div class="infoline"><i class="fa-solid fa-phone fa-fw"></i> {{ phone }}</div>
-          <div class="infoline"><i class="fa-solid fa-map-location-dot fa-fw"></i> {{ address }}</div>
-          <div class="infoline"><i class="fa-regular fa-envelope fa-fw"></i> {{ email }}</div>
-          <div class="infoline"><i class="fa-brands fa-linkedin fa-fw"></i> <a href="{{ linkedin }}">{{ linkedin }}</a> </div>
-          <div class="infoline"><i class="fa-solid fa-globe fa-fw"></i> <a href="https://ktollinger.github.io/">ktollinger.github.io</a></div>
+          <div class="subtitle">{{ description | default: cv.person.role[lang] }}</div>
+          <div class="infoline"><i class="fa-solid fa-phone fa-fw"></i> {{ phone | default: cv.person.phone }}</div>
+          <div class="infoline"><i class="fa-solid fa-map-location-dot fa-fw"></i> {{ address | default: cv.person.location[lang] }}</div>
+          <div class="infoline"><i class="fa-regular fa-envelope fa-fw"></i> {{ email | default: cv.person.email }}</div>
+          <div class="infoline"><i class="fa-brands fa-linkedin fa-fw"></i> <a href="{{ linkedin | default: cv.person.linkedin.url }}">{{ linkedin | default: cv.person.linkedin.url }}</a></div>
+          <div class="infoline"><i class="fa-solid fa-globe fa-fw"></i> <a href="{{ cv.person.web.url }}">{{ cv.person.web.label }}</a></div>
         </div>
         <div class="image-container">
             <img src="{{ '/img/kamil.jpg' | url }}" width="200" height="200" alt="Portrait Image">
